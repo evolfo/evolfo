@@ -13,15 +13,6 @@ Before software engineering, I worked as a touring drummer. Building tools for t
 - **[Harmony & Design](https://harmonyand.design)** - Web development and music composition, from digital experiences to sonic work.
 - **[Portfolio](https://spampinato.dev)** - Selected product and engineering work.
 
-## Selected upstream contributions
-
-These are examples of contributions developed and submitted on my behalf by AI coding agents, then merged by upstream maintainers. The linked pull requests document the changes, tests, and review history.
-
-- [Claudit #1720](https://github.com/Nitjsefnie/claudit/pull/1720) - Corrected request accounting in the transcript dashboard while preserving context-growth chart parity.
-- [Octane #3929](https://github.com/octanejs/octane/pull/3929) - Reject invalid paired benchmark timing samples to preserve comparison integrity.
-- [Octane #3931](https://github.com/octanejs/octane/pull/3931) - Correct UTF-8 decoding across streamed HTTP response chunk boundaries.
-- [OpenMausBot #10500](https://github.com/milind-soni/OpenMausBot/pull/10500) - Preserve existing files when exporting transcripts.
-
 ## Technical focus
 
 TypeScript · JavaScript · React · Next.js · React Native/Expo · Astro · Go · PostgreSQL · gRPC/Protobuf · MCP · AWS · GCP · Playwright · accessibility · web performance · testing
